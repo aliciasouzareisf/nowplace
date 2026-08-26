@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(
+        180deg,
+        #ffb6d9 0%,
+        #ff8fc7 30%,
+        #d94f9d 65%,
+        #3b102b 100%
+    );
+    background-attachment: fixed;
+    color: #ffffff;
+    padding: 30px 20px;
+}
+
+/* TÍTULO */
+
+h1 {
+    color: #ffffff;
+    font-size: 38px;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* NOME DE USUÁRIO */
+
+#usuario {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
+    margin-bottom: 8px;
+
+    border: 1px solid #f28bc0;
+    border-radius: 20px;
+
+    background: rgba(26, 26, 26, 0.90);
+    color: #ffffff;
+
+    font-size: 15px;
+    outline: none;
+}
+
+#usuario::placeholder {
+    color: #bbbbbb;
+}
+
+#usuario:focus {
+    border-color: #ff6fbd;
+    box-shadow: 0 0 10px rgba(255, 111, 189, 0.4);
+}
+
+#usuario-selecionado {
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* CÂMERA */
+
+#camera-container {
+    width: 100%;
+    max-width: 450px;
+
+    background: rgba(26, 26, 26, 0.90);
+
+    border: 1px solid #f28bc0;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 4px 20px rgba(0,0,0,0.5),
+        0 0 15px rgba(255,105,180,0.15);
+
+    backdrop-filter: blur(5px);
+
+    margin-bottom: 15px;
+}
+
+#webcam {
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    background: #000;
+
+    border: 1px solid #444;
+
+    display: block;
+
+    /* NÃO ESPELHAR */
+    transform: none;
+}
+
+/* BOTÃO */
+
+.btn {
+    width: 100%;
+    max-width: 450px;
+
+    border: none;
+
+    border-radius: 20px;
+
+    padding: 13px 15px;
+
+    font-weight: bold;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    background: #ffffff;
+
+    color: #c73888;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.btn:hover {
+    background: #ffe1f0;
+
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn:disabled {
+    background: #aaaaaa;
+
+    color: #555555;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+/* FEED */
+
+#feed {
+    width: 100%;
+    max-width: 450px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+/* TELA BLOQUEADA */
+
+.lock-screen {
+    width: 100%;
+
+    background: rgba(26, 26, 26, 0.90);
+
+    border: 1px solid #f28bc0;
+
+    padding: 25px 20px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.5),
+        0 0 15px rgba(255,105,180,0.15);
+
+    backdrop-filter: blur(5px);
+}
+
+.lock-screen p:first-child {
+    font-size: 17px;
+
+    margin-bottom: 8px;
+}
+
+/* PUBLICAÇÃO */
+
+.now-card {
+    width: 100%;
+
+    background: rgba(26, 26, 26, 0.90);
+
+    border: 1px solid #f28bc0;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.5),
+        0 0 15px rgba(255,105,180,0.15);
+
+    backdrop-filter: blur(5px);
+}
+
+/* CABEÇALHO DA PUBLICAÇÃO */
+
+.now-header {
+    text-align: left;
+
+    margin-bottom: 8px;
+
+    font-size: 13px;
+
+    color: #bbbbbb;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.now-header strong {
+    color: #ffffff;
+}
+
+/* FOTOS DA PUBLICAÇÃO */
+
+.photo-container {
+    position: relative;
+
+    width: 100%;
+
+    height: 350px;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    background: #000;
+}
+
+.img-main {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.img-sub {
+    position: absolute;
+
+    top: 10px;
+    left: 10px;
+
+    width: 100px;
+    height: 130px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    border: 2px solid #ffffff;
+
+    cursor: grab;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    #webcam {
+        height: 280px;
+    }
+
+    .photo-container {
+        height: 320px;
+    }
+}
